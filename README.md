@@ -2,7 +2,9 @@
 
 <p align="center">
   <a href="https://wisdom-ofogba.vercel.app"><img src="https://img.shields.io/badge/Portfolio-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" height="28"></a>&nbsp;
-  <a href="https://x.com/OfogbaWisdom"><img src="https://img.shields.io/badge/@OfogbaWisdom-000000?style=for-the-badge&logo=x&logoColor=white" alt="@OfogbaWisdom" height="28"></a>
+  <a href="https://x.com/OfogbaWisdom"><img src="https://img.shields.io/badge/@OfogbaWisdom-000000?style=for-the-badge&logo=x&logoColor=white" alt="@OfogbaWisdom" height="28"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/wisdom-ofogba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iNCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGZpbGw9IiMwQTY2QzIiIGQ9Ik01LjUgOS41aDN2OWgtM3pNNyA0LjhhMS43NSAxLjc1IDAgMSAxIDAgMy41IDEuNzUgMS43NSAwIDAgMSAwLTMuNXpNMTAuNCA5LjVoMi45djEuM2MuNC0uOCAxLjQtMS41IDIuOS0xLjUgMyAwIDMuNiAyIDMuNiA0LjZ2NC42aC0zdi00LjFjMC0xIDAtMi4zLTEuNC0yLjNzLTEuNiAxLjEtMS42IDIuMnY0LjJoLTN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" height="28"></a>&nbsp;
+  <a href="mailto:wisetega007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="28"></a>
 </p>
 
 Software and AI engineer in Lagos. I build full-stack products with AI inside them: computer vision for security cameras, LLM tools, and booking and commerce platforms that real businesses run on. I study Data Science at the University of Lagos.
