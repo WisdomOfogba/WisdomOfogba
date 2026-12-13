@@ -25,7 +25,7 @@ Most of this code is private to the companies and clients I built it for, so her
 </p>
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/thelo-dark.svg"><img src="assets/cards/thelo-light.svg" alt="Thelo, gifts across Nigerian cities with escrow. What I built: the front end, from design to build. Next.js 16, Tailwind CSS v4." width="49%"></picture>
-  <a href="https://setldin.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/setld-dark.svg"><img src="assets/cards/setld-light.svg" alt="Setld, student housing. What I built: landing page and sign-in. TypeScript." width="49%"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/setld-dark.svg"><img src="assets/cards/setld-light.svg" alt="Setld, student housing. What I built: landing page and sign-in. TypeScript." width="49%"></picture>
 </p>
 
 ## Projects you can open
