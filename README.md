@@ -1,10 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Wisdom Ofogba. Software and AI engineer in Lagos. I build full-stack products with AI inside them." width="100%">
-</picture>
+<p><img src="assets/header.svg" alt="Wisdom Ofogba. Software and AI engineer in Lagos. I build full-stack products with AI inside them." width="100%"></p>
 
 <p align="center">
-  <a href="https://wisdom-ofogba.vercel.app">Portfolio</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://x.com/OfogbaWisdom">X</a>
+  <a href="https://wisdom-ofogba.vercel.app"><img src="https://img.shields.io/badge/Portfolio-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" height="28"></a>&nbsp;
+  <a href="https://x.com/OfogbaWisdom"><img src="https://img.shields.io/badge/@OfogbaWisdom-000000?style=for-the-badge&logo=x&logoColor=white" alt="@OfogbaWisdom" height="28"></a>
 </p>
 
 Software and AI engineer in Lagos. I build full-stack products with AI inside them: computer vision for security cameras, LLM tools, and booking and commerce platforms that real businesses run on. I study Data Science at the University of Lagos.
@@ -32,22 +30,35 @@ Most of this code is private to the companies and clients I built it for, so her
 
 ## Projects you can open
 
-<p>
-  <a href="https://github.com/WisdomOfogba/repo-riote"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/reporiot-dark.svg"><img src="assets/cards/reporiot-light.svg" alt="RepoRiot: paste a GitHub profile and Gemini writes a code-review style roast, with every claim checked against the real repos. Next.js 16, Gemini, Zod." width="49%"></picture></a>
-  <a href="https://github.com/WisdomOfogba/restockwise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/restockwise-dark.svg"><img src="assets/cards/restockwise-light.svg" alt="RestockWise: offline-first inventory and restock planning for small shops. Next.js, PWA." width="49%"></picture></a>
-</p>
-<p>
-  <a href="https://github.com/WisdomOfogba/medbridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/medbridge-dark.svg"><img src="assets/cards/medbridge-light.svg" alt="MedBridge: helps hospitals forecast supply needs and find stock at nearby hospitals. Python, Streamlit." width="49%"></picture></a>
-  <a href="https://github.com/WisdomOfogba/samzy-media"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/samzy-media-dark.svg"><img src="assets/cards/samzy-media-light.svg" alt="Samzy Media: site and admin for a motion design studio. Next.js, MongoDB." width="49%"></picture></a>
-</p>
-
-| Project | What it does | Links |
-| --- | --- | --- |
-| **RepoRiot** | Paste a GitHub profile and Gemini writes a code-review style roast, with every claim checked against the real repos. | [Code](https://github.com/WisdomOfogba/repo-riote) · [Try it](https://inter-roast.vercel.app) |
-| **RestockWise** | Offline-first inventory and restock planning for small shops. | [Code](https://github.com/WisdomOfogba/restockwise) · [Try it](https://restockwise.vercel.app) |
-| **MedBridge** | Helps hospitals forecast supply needs and find stock at nearby hospitals. | [Code](https://github.com/WisdomOfogba/medbridge) |
-| **Samzy Media** | Site and admin for a motion design studio. | [Code](https://github.com/WisdomOfogba/samzy-media) · [Visit](https://samzy-media.vercel.app) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<p><a href="https://github.com/WisdomOfogba/repo-riote"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/reporiot-dark.svg"><img src="assets/cards/reporiot-light.svg" alt="RepoRiot: paste a GitHub profile and Gemini writes a code-review style roast, with every claim checked against the real repos. Next.js 16, Gemini, Zod." width="100%"></picture></a></p>
+<p align="center"><a href="https://github.com/WisdomOfogba/repo-riote"><img src="https://img.shields.io/badge/Code-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Code" height="28"></a>&nbsp;<a href="https://inter-roast.vercel.app"><img src="https://img.shields.io/badge/Try%20it-16a34a?style=for-the-badge&logo=vercel&logoColor=white" alt="Try it" height="28"></a></p>
+</td>
+<td width="50%" valign="top">
+<p><a href="https://github.com/WisdomOfogba/restockwise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/restockwise-dark.svg"><img src="assets/cards/restockwise-light.svg" alt="RestockWise: offline-first inventory and restock planning for small shops. Next.js, PWA." width="100%"></picture></a></p>
+<p align="center"><a href="https://github.com/WisdomOfogba/restockwise"><img src="https://img.shields.io/badge/Code-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Code" height="28"></a>&nbsp;<a href="https://restockwise.vercel.app"><img src="https://img.shields.io/badge/Try%20it-16a34a?style=for-the-badge&logo=vercel&logoColor=white" alt="Try it" height="28"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><a href="https://github.com/WisdomOfogba/medbridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/medbridge-dark.svg"><img src="assets/cards/medbridge-light.svg" alt="MedBridge: helps hospitals forecast supply needs and find stock at nearby hospitals. Python, Streamlit." width="100%"></picture></a></p>
+<p align="center"><a href="https://github.com/WisdomOfogba/medbridge"><img src="https://img.shields.io/badge/Code-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Code" height="28"></a></p>
+</td>
+<td width="50%" valign="top">
+<p><a href="https://github.com/WisdomOfogba/samzy-media"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/samzy-media-dark.svg"><img src="assets/cards/samzy-media-light.svg" alt="Samzy Media: site and admin for a motion design studio. Next.js, MongoDB." width="100%"></picture></a></p>
+<p align="center"><a href="https://github.com/WisdomOfogba/samzy-media"><img src="https://img.shields.io/badge/Code-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Code" height="28"></a>&nbsp;<a href="https://samzy-media.vercel.app"><img src="https://img.shields.io/badge/Visit-16a34a?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit" height="28"></a></p>
+</td>
+</tr>
+</table>
 
 ## What I work with
 
-Python, TypeScript, React, Next.js, Node.js, FastAPI, PostgreSQL, MongoDB, Supabase, Docker, Gemini API, YOLO, Vercel.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,nodejs,fastapi,postgres,mongodb,supabase,docker,vercel&perline=11" alt="Python, TypeScript, React, Next.js, Node.js, FastAPI, PostgreSQL, MongoDB, Supabase, Docker, Vercel">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" height="28">&nbsp;
+  <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=white" alt="YOLO" height="28">
+</p>
